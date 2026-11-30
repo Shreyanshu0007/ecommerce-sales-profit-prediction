@@ -44,7 +44,7 @@ Logistic Regression:
 - R2 improved from -0.72 to 0.31 after removing Profit outliers with IQR, from 9,994 rows to 8,113 rows.
 
 ## Power BI Dashboard
-
+![Power BI Dashboard](powerbi/dashboard.png)
 
 ## How to Run the App
 pip install streamlit
