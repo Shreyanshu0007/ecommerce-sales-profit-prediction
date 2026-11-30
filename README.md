@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# ecommerce-sales-profit-prediction
-=======
 # E-Commerce Sales and Profit Prediction
 
 ## Problem
